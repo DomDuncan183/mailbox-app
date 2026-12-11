@@ -1,0 +1,39 @@
+{
+  "name": "yellow-tree-2faa",
+  "main": "worker.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-10-13",
+  "compatibility_flags": ["fetch_redirect_error"],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "33e9c3e2-7faa-4c0f-be12-86887e4a0887",
+      "database_name": "mailbox-db"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MAILBOX_BUCKET",
+      "bucket_name": "mailbox-data"
+    }
+  ],
+  "keep_vars": true,
+  "account_id": "9e11db9afc1b564a21ccf36330bd0133"
+}

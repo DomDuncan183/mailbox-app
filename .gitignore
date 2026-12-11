@@ -1,0 +1,42 @@
+# macOS and temporary editor files
+.DS_Store
+._*
+*~
+*.swp
+*.swo
+
+# Xcode build output and per-user settings
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.hmap
+*.xcresult/
+
+# Swift Package Manager generated state
+.build/
+.swiftpm/
+
+# Backend dependencies and local Cloudflare state
+node_modules/
+.wrangler/
+coverage/
+*.log
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.p8
+*.pem
+*.p12
+*.mobileprovision
